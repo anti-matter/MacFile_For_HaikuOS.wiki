@@ -29,12 +29,11 @@ NOTE: FPGetDirParms and FPGetFileParms were deprecated by Apple in early version
 # Installation
 To install MFS, just double click the installer.sh script from within tracker or run it from Terminal. It will place all the files in their correct locations. Specifically, it places the following files:
 
-* `home/config/bin/afp_server - this is the AFP server service`
-* `home/config/boot/afp_server - link so the server starts at boot`
-* `home/config/bin/MacFile - this is the configuration utility`
-* `home/config/add-ons/Tracker/CreateAfpShare - this is a Tracker add-on to easily create new shares`
-* `home/config/be/Applications/afp_server - link`
-* `home/config/be/Preferences/MacFile - link`
+* `home/config/non-packaged/apps/afp_server - this is the AFP server service`
+* `home/config/boot/launch/afp_server - link so the server starts at boot`
+* `home/config/non-packaged/apps/MacFile - this is the configuration utility`
+* `home/config/non-packaged/deskbar/menu/Applications/afp_server - link`
+* `home/config/non-packaged/deskbar/menu/Preferences/MacFile - link`
 
 ### Getting MFS to start automatically
 As of version 1.8 for Haiku, the install script will automatically place a link to the afp_server application in the `home/config/boot/launch` folder so it will start up automatically at boot time.
@@ -47,6 +46,8 @@ Once MFS is installed and running, you can use the MacFile preference applicatio
 * What message (if any) users will see when they log in
 * The name for your server that AFP clients will see
 * Server statistics such as throughput, bytes transferred, etc.
+
+![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/7752295b-20a3-4e1d-88f5-ae662a4c7efe)
 
 ### Managing Users
 MacFile provides a rudimentary user authentication system. With the preference application you can allow only certain users to access your AFP shares by entering user names and passwords. You can also tell MFS who has admin privileges. Currently, "Admin Privileges" only means that users are listed as "owners" of the shares. This way, window positions and view settings on the client are saved between logins. Admins also ALWAYS get full access to all shares regardless of how you configured the folders using the method below. If you are not an "Admin", you are basically just a normal user.
