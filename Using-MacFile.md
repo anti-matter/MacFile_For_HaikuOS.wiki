@@ -2,7 +2,7 @@
 Welcome to the Macintosh File Server (MacFile) for Haiku! This multi-threaded server, written from the ground up for the BeOS/Haiku, will allow Macintosh clients to share files with a machine running the Haiku OS. Once MFS is installed, Mac clients can connect using their native AFP protocol to shares located on the Haiku machine.
 
 ### What's Supported
-Currently, MFS implements the AFP 3.2 specification and is compatible with either Classic MacOS or Mac OS X clients. The only restriction is that the Mac clients must support AFP over TCP/IP (AFP 2.2 which first appeared in AppleShare 3.7.4 and later).
+Currently, MacFile implements the AFP 3.2 specification and is compatible with either Classic MacOS or Mac OS X clients. The only restriction is that the Mac clients must support AFP over TCP/IP (AFP 2.2 which first appeared in AppleShare 3.7.4 and later).
 
 As of version 1.7, MFS supports the DHCAST128 user authentication method (UAM). This means that MacOS X clients can login to MFS using their own native password encryption implementation. With this support, you can now safely and securely login and change your passwords from any MacOS X system that supports the old filing protocol (up to and including MacOS X 10.5).
 
@@ -27,7 +27,7 @@ The following AFP API calls are not supported in MFS. Note that the absence of a
 NOTE: FPGetDirParms and FPGetFileParms were deprecated by Apple in early versions of the filing protocol and won't be supported.
 
 # Installation
-To install MFS, just double click the installer.sh script from within tracker or run it from Terminal. It will place all the files in their correct locations. Specifically, it places the following files:
+To install MacFile, just double click the installer.sh script from within tracker or run it from Terminal. It will place all the files in their correct locations. Specifically, it places the following files:
 
 * `home/config/non-packaged/apps/afp_server - this is the AFP server service`
 * `home/config/boot/launch/afp_server - link so the server starts at boot`
@@ -35,11 +35,11 @@ To install MFS, just double click the installer.sh script from within tracker or
 * `home/config/non-packaged/deskbar/menu/Applications/afp_server - link`
 * `home/config/non-packaged/deskbar/menu/Preferences/MacFile - link`
 
-### Getting MFS to start automatically
+### Getting MacFile to start automatically
 As of version 1.8 for Haiku, the install script will automatically place a link to the afp_server application in the `home/config/boot/launch` folder so it will start up automatically at boot time.
 
 # Configuring MacFile
-Once MFS is installed and running, you can use the MacFile preference application to configure and view:
+Once MacFile is installed and running, you can use the MacFile preference application to configure and view:
 
 * What directories you are sharing
 * What users have access to your server via AFP
