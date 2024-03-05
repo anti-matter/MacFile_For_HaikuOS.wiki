@@ -2,7 +2,7 @@
 Welcome to the Macintosh File Server (MacFile) for Haiku! This multi-threaded server, written from the ground up for the BeOS/Haiku, will allow Macintosh clients to share files with a machine running the Haiku OS. Once MFS is installed, Mac clients can connect using their native AFP protocol to shares located on the Haiku machine.
 
 ### What's Supported
-Currently, MacFile implements the AFP 3.2 specification and is compatible with either Classic MacOS or Mac OS X clients. The only restriction is that the Mac clients must support AFP over TCP/IP (AFP 2.2 which first appeared in AppleShare 3.7.1 (MacOS 8.0) and later). Currently, for Classic MacOS, the only version of AppleShare that is supported is 3.7.1. See the Known Issues Wiki for more info.
+Currently, MacFile implements the AFP 3.2 specification and is compatible with either Classic MacOS or Mac OS X clients. The only restriction is that the Mac clients must support AFP over TCP/IP (AFP 2.2 which first appeared in AppleShare 3.7.1 (MacOS 8.0) and later). Currently, for Classic MacOS on 68K systems, the only version of AppleShare that is supported is 3.7.1. PowerPC machines can use any version of AppleShare. See the Known Issues Wiki for more info.
 
 As of version 1.7, MFS supports the DHCAST128 user authentication method (UAM). This means that MacOS X clients can login to MFS using their own native password encryption implementation. With this support, you can now safely and securely login and change your passwords from any MacOS X system that supports the old filing protocol (up to and including MacOS X 10.5).
 
