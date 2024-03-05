@@ -72,9 +72,3 @@ The AFP spec allows the use of a separate name for the server from the one that 
 
 If you wish to revert back to the default system hostname, just press the "Default" button in the Set Server Name dialog.
 
-# Known issues
-Renaming files and directories to long names: For files with long names (longer than 32 characters), you can read them from the server and copy them to the server. However, you cannot rename an existing file on the server to a longer name. I don't know why this is, the client stops the action without even making a request to the server, so this looks like a client issue.
-
-Tested Clients: This server has only been tested with MacOS 7.6, 8.0, 8.1, 9.2.1, MacOS X 10.4 & 10.5 clients. Please let me know if any other clients work (or don't). I have noticed crashing on 68K-based Macs when running 7.6+ and attempting to mount a file share.
-
-There appears to be a bug in the MacOS X AppleShare client that prevents the changing of passwords when the password is expired. This is supposed to be allowed but I cannot find a way around it.
