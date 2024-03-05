@@ -1,10 +1,10 @@
 # Introduction
-Welcome to the Macintosh File Server (MacFile) for Haiku! This multi-threaded server, written from the ground up for the BeOS/Haiku, will allow Macintosh clients to share files with a machine running the Haiku OS. Once MFS is installed, Mac clients can connect using their native AFP protocol to shares located on the Haiku machine.
+Welcome to the Macintosh File Server (MacFile) for Haiku! This multi-threaded server, written from the ground up for the BeOS/Haiku, will allow Macintosh clients to share files with a machine running the Haiku OS. Once MacFile is installed, Mac clients can connect using their native AFP protocol to shares located on the Haiku machine.
 
 ### What's Supported
 Currently, MacFile implements the AFP 3.2 specification and is compatible with either Classic MacOS or Mac OS X clients. The only restriction is that the Mac clients must support AFP over TCP/IP (AFP 2.2 which first appeared in AppleShare 3.7.1 (MacOS 8.0) and later). Currently, for Classic MacOS on 68K systems, the only version of AppleShare that is supported is 3.7.1. PowerPC machines can use any version of AppleShare. See the Known Issues Wiki for more info.
 
-As of version 1.7, MFS supports the DHCAST128 user authentication method (UAM). This means that MacOS X clients can login to MFS using their own native password encryption implementation. With this support, you can now safely and securely login and change your passwords from any MacOS X system that supports the old filing protocol (up to and including MacOS X 10.5).
+As of version 1.7, MacFile supports the DHCAST128 user authentication method (UAM). This means that MacOS 9/X clients can login to MacFile using their own native password encryption implementation. With this support, you can now safely and securely login and change your passwords from any MacOS X system that supports the old filing protocol (up to and including MacOS X 10.5).
 
 ### What's Not Supported
 There is only a very rudimentary folder level security system provide in Haiku. You can only limit access to certain shares between three groups of users: Administrators, guests and users.See section 3 for a detailed description on how to configure your folders to restrict/grant access.
@@ -50,7 +50,7 @@ Once MacFile is installed and running, you can use the MacFile preference applic
 ![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/7752295b-20a3-4e1d-88f5-ae662a4c7efe)
 
 ### Managing Users
-MacFile provides a rudimentary user authentication system. With the preference application you can allow only certain users to access your AFP shares by entering user names and passwords. You can also tell MFS who has admin privileges. Currently, "Admin Privileges" only means that users are listed as "owners" of the shares. This way, window positions and view settings on the client are saved between logins. Admins also ALWAYS get full access to all shares regardless of how you configured the folders using the method below. If you are not an "Admin", you are basically just a normal user.
+MacFile provides a rudimentary user authentication system. With the preference application you can allow only certain users to access your AFP shares by entering user names and passwords. You can also tell MacFile who has admin privileges. Currently, "Admin Privileges" only means that users are listed as "owners" of the shares. This way, window positions and view settings on the client are saved between logins. Admins also ALWAYS get full access to all shares regardless of how you configured the folders using the method below. If you are not an "Admin", you are basically just a normal user.
 
 ### Setting Permissions
 MacFile uses Haiku's filesystem permission attributes to provide at least some rudimentary directory access control. Specifically, it uses the Posix permissions available in the filesystem to control access for guests and normal users.
@@ -61,7 +61,7 @@ Permissions are set as in the table below. Normal user permissions are reported 
 
 The execute access settings are not understood by Macintosh clients, so we use this setting to determine whether or not Mac clients can view the files in a particular directory.
 
-Below is an example of how you would create a drop folder (users & guests can write to, but not read or see the folder's contents). In the below example, users and guests can copy files into a particular directory, but cannot open it to view it's contents. Note that you do not want to apply these settings to the root directory of an MFS volume (the shared folder) otherwise users and guests will not be able to mount the volume.
+Below is an example of how you would create a drop folder (users & guests can write to, but not read or see the folder's contents). In the below example, users and guests can copy files into a particular directory, but cannot open it to view it's contents. Note that you do not want to apply these settings to the root directory of a MacFile volume (the shared folder) otherwise users and guests will not be able to mount the volume.
 
 ![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/ba910fea-473a-4858-9468-9719d89b6a5d)
 
