@@ -2,7 +2,7 @@
 
 ## 680x0 Macs
 In order to get a 680x0 Macintosh to mount a volume over TCP/IP, you need to:
-1. Install 7.5.x with OpenTransport 1.3
+1. Install 7.5.x with OpenTransport 1.3 (I have not tried older systems, but it may work).
 2. Copy an AppleShare client file (which appears in the Chooser) from _**MacOS 8.0**_ to your system 7.5.x installation, or...
 3. Install MacOS 8.0 on your system if you can.
 
