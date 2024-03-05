@@ -7,7 +7,7 @@ Currently, MacFile implements the AFP 3.2 specification and is compatible with e
 As of version 1.7, MacFile supports the DHCAST128 user authentication method (UAM). This means that MacOS 9/X clients can login to MacFile using their own native password encryption implementation. With this support, you can now safely and securely login and change your passwords from any MacOS X system that supports the old filing protocol (up to and including MacOS X 10.5).
 
 ### What's Not Supported
-There is only a very rudimentary folder level security system provide in Haiku. You can only limit access to certain shares between three groups of users: Administrators, guests and users.See section 3 for a detailed description on how to configure your folders to restrict/grant access.
+There is only a very rudimentary folder level security system provide in Haiku. You can only limit access to certain shares between three groups of users: Administrators, guests and users. See section 3 for a detailed description on how to configure your folders to restrict/grant access.
 
 AppleTalk connections are not supported.
 
