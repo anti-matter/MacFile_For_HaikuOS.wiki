@@ -12,7 +12,7 @@ There is only a very rudimentary folder level security system provide in Haiku. 
 AppleTalk connections are not supported.
 
 ### Unsupported API
-The following AFP API calls are not supported in MFS. Note that the absence of all the API's below does not affect the usability of this server with Macintosh clients. The only reason I list these here is in case a developer tries to write a custom application that attempts to use these calls.
+The following AFP API calls are not supported in MacFile. Note that the absence of all the API's below does not affect the usability of this server with Macintosh clients. The only reason I list these here is in case a developer tries to write a custom application that attempts to use these calls.
 
 * FPOpenDir (not required)
 * FPDirClose (not required)
