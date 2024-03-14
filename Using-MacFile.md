@@ -18,7 +18,6 @@ The following AFP API calls are not supported in MacFile. Note that the absence 
 * FPDirClose (not required)
 * FPSetVolParms (irrelevant since BeOS doesn't support a backup date)
 * FPDeleteID (don't have too according to spec - not possible with Be file system)
-* FPResolveID (don't have too according to spec - not possible with Be file system)
 * FPExchangeFiles (not required)
 * FPGetAuthMethods (irrelevant since BeOS doesn't support users)
 * FPCatSearch (not required)
