@@ -56,6 +56,8 @@ MacFile uses Haiku's filesystem permission attributes to provide at least some r
 
 Permissions are set as in the table below. Normal user permissions are reported to the Mac client as they are set by the "Group" column. Since groups are currently not supported in BeOS, we borrow these settings for normal user access permissions. Guest access is controlled by the settings in the "Other" column. The figure below shows how MacFile views the permissions settings in a graphical manner.
 
+![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/981d49e1-3f57-46ff-9c19-1f94760a04f7)
+
 In the example in Figure 1 below, users have full read/write access to the sample directory and guests have just read only.
 
 ![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/dc5bd9de-bc46-4100-8020-18cfe7428143)
