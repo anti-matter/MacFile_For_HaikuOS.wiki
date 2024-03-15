@@ -54,7 +54,7 @@ MacFile provides a rudimentary user authentication system. With the preference a
 ### Setting Permissions
 MacFile uses Haiku's filesystem permission attributes to provide at least some rudimentary directory access control. Specifically, it uses the Posix permissions available in the filesystem to control access for guests and normal users.
 
-Permissions are set as in the table below. Normal user permissions are reported to the Mac client as they are set by the "Group" column. Since groups are currently not supported in BeOS, we borrow these settings for normal user access permissions. Guest access is controlled by the settings in the "Other" column. The figure below shows how MacFile views the permissions settings in a graphical manner.
+Permissions are set as in the table below. **Administrators** always have FULL access to all shares and subdirectories, regardless of any permission settings. Normal **user** permissions are reported to the Mac client as they are set in the "Group" column. Since groups are currently not supported in BeOS, we borrow these settings for normal user access permissions. **Guest** access is controlled by the settings in the "Other" column. The figure below shows how MacFile views the permissions settings in a graphical manner.
 
 ![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/61617c48-aff4-4950-9692-4a60f98ee4fd)
 
@@ -62,13 +62,13 @@ In the example in Figure 1 below, users have full read/write access to the sampl
 
 ![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/dc5bd9de-bc46-4100-8020-18cfe7428143)
 
-The execute access settings are not understood by Macintosh clients, so we use this setting to determine whether or not Mac clients can view the files in a particular directory.
+The execute access settings are not understood by Macintosh clients, so we use this setting to determine whether or not Mac clients can view (search) the files in a particular directory.
 
 Below is an example of how you would create a drop folder (users & guests can write to, but not read or see the folder's contents). In the below example, users and guests can copy files into a particular directory, but cannot open it to view it's contents. Note that you do not want to apply these settings to the root directory of a MacFile volume (the shared folder) otherwise users and guests will not be able to mount the volume.
 
 ![image](https://github.com/anti-matter/MacFile_For_HaikuOS/assets/6510597/ba910fea-473a-4858-9468-9719d89b6a5d)
 
-In the above example, administrators continue to have full unrestricted access to all shares and directories on a particular server. The "Owner" bits are ignored at this time as their meaning is irrelevant.
+In the above example, administrators (owners) continue to have full unrestricted access to all shares and directories on a particular server. The "Owner" bits are ignored at this time as their meaning is irrelevant.
 
 ### Setting The Server Name
 The AFP spec allows the use of a separate name for the server from the one that may be set as the machine/host name. This is lucky for us on Haiku or BeOS as there is currently no way to set the machine's name or host name (easily anyway). By default, MacFile will use the hostname of the machine, but you can set a more unique name via the MacFile preference application. Just choose Utilities->Set Server Name... from the preference application menu.
