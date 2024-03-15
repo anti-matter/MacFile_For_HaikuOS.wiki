@@ -76,7 +76,7 @@ The AFP spec allows the use of a separate name for the server from the one that 
 If you wish to revert back to the default system hostname, just press the "Default" button in the Set Server Name dialog.
 ### **Accessing shares from the Mac**
 
-To access shares you have shared out using the Personal AFP Server, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X). On MacOS, use the **Server IP Address** button in the chooser to enter your Windows computer's IP address.
+To access shares you have shared out on MacFile, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X). On MacOS, use the **Server IP Address** button in the chooser to enter your Windows computer's IP address.
 
 ![chooser_ip](https://github.com/anti-matter/Windows_AFP_Server/assets/6510597/0b327184-eecb-4172-908f-80ebc4652418)
 
