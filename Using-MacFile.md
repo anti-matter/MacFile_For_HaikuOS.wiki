@@ -74,7 +74,7 @@ In the above example, administrators (owners) continue to have full unrestricted
 The AFP spec allows the use of a separate name for the server from the one that may be set as the machine/host name. This is lucky for us on Haiku or BeOS as there is currently no way to set the machine's name or host name (easily anyway). By default, MacFile will use the hostname of the machine, but you can set a more unique name via the MacFile preference application. Just choose Utilities->Set Server Name... from the preference application menu.
 
 If you wish to revert back to the default system hostname, just press the "Default" button in the Set Server Name dialog.
-### **Accessing shares from the Mac**
+# **Accessing shares from the Mac**
 
 To access shares you have shared out on MacFile, open the Chooser on the Mac client (MacOS), or use server connect (MacOS X). On MacOS, use the **Server IP Address** button in the chooser to enter your Windows computer's IP address.
 
